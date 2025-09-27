@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Layout</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        /* Header Styling */
+        #divheader {
+            height: 160px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Banner Section */
+        #banner {
+            height: 104px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Top Left Links */
+        #topleft ul {
+            display: flex;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        #topleft ul li {
+            padding-left: 10px;
+            padding-right: 10px;
+        }
+
+        #topleft ul li a {
+            text-decoration: none;
+            color: blueviolet;
+        }
+
+        /* Logo Styling */
+        #logo {
+            width: 560px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        #logo img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        /* Search Section */
+        #divtimkiem {
+            width: 300px;
+            text-align: center;
+        }
+
+        /* Navigation Menu */
+        #divmenu {
+            height: 56px;
+            background-color: #b22d30;
+        }
+
+        #divmenu ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100%;
+        }
+
+        #divmenu li {
+            margin: 0 20px;
+        }
+
+        #divmenu a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        #divmenu a:hover {
+            text-decoration: underline;
+        }
+
+        /* Content Section */
+        #container {
+            min-height: 500px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        #container img {
+            width: 100%;
+            max-width: 1200px;
+            height: auto;
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <div id="divheader">
+            <!-- Banner Section -->
+            <div id="banner">
+                <div id="topleft">
+                    <ul>
+                        <li><a href="#">TRANG CHỦ</a></li>
+                        <li><a href="#">EGOV</a></li>
+                        <li><a href="#">SINH VIÊN</a></li>
+                    </ul>
+                </div>
+                
+                <div id="logo">
+                    <img src="assets/images/Ten-truong-do-1000x159.png" alt="Logo"/>
+                </div>
+                <div id="divtimkiem">
+                    Phần tìm kiếm
+                </div>
+            </div>
+
+            <!-- Navigation Menu -->
+            <div id="divmenu">
+                <ul>
+                    <li><a href="#">GIỚI THIỆU</a></li>
+                    <li><a href="#">TIN TỨC - SỰ KIỆN</a></li>
+                    <li><a href="#">TUYỂN SINH</a></li>
+                    <li><a href="#">CÔNG KHAI GIÁO DỤC</a></li>
+                    <li><a href="#">CƠ CẤU TỔ CHỨC</a></li>
+                    <li><a href="#">LIÊN KẾT</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <!-- Content Section -->
+    <div id="container">
+        <img src="assets/images/Screenshot 2025-09-27 141710.png" alt="Content Image"/>
+    </div>
+
+    <footer>
+        <!-- Footer content here -->
+    </footer>
+</body>
+</html>
